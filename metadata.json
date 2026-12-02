@@ -1,0 +1,6 @@
+{
+  "name": "Project Dignité",
+  "description": "Dignity for Every Generation — A youth-led community service movement connecting generations through kindness, service, empowerment, and global voices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
